@@ -1,2 +1,16 @@
 # senac-logica-programacao
-Exercícios, desafios e simulados desenvolvidos durante as aulas de Lógica de Programação no Senac.
+Repositório com exercícios, desafios e simulados desenvolvidos durante as aulas de Lógica de Programação no Senac.
+
+Tecnologias utilizadas
+- JavaScript
+- Node.js
+- prompt-sync
+
+Objetivo
+Praticar fundamentos de programação, incluindo:
+- Variáveis
+- Condicionais
+- Estruturas de repetição
+- Vetores
+- Funções
+- Lógica aplicada
