@@ -1,0 +1,13 @@
+const prompt = require("prompt-sync")()
+
+const nota_aluno = prompt("Digite aqui sua nota conceito: ")
+
+if (nota_aluno == "D"){
+    console.log('Você foi reprovado :(')
+} else if (nota_aluno == "C"){
+    console.log('Você quase foi reprovado, se esforce mais!!')
+} else if (nota_aluno == "B"){
+    console.log('Você passou! (mas podia ser melhor)')
+} else {
+    console.log('Você passou e tirou a nota máxima!')
+}
